@@ -8,7 +8,7 @@ const Tour = ({ id, image, info, name, price, removeTour}) => {
         <span className='tour-price'>${price}</span>
         <div className='tour-info'>
             <h5>{name}</h5>
-            <p>{readMore ? info : `${info.substring(0,150)}...`}
+            <p>{readMore ? info : `${info.substring(0,150)}... `}
                 <button type="button" className='info-btn' onClick={()=>setReadMore(!readMore)}>
                     {readMore?'Mostrar menos':'Mostrar más'}
                 </button>
